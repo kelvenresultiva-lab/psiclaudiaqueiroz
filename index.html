@@ -2434,6 +2434,12 @@ body{
 /* com 7 itens o menu do topo só cabe a partir de 1200px */
 @media(min-width:1100px) and (max-width:1199px){ .header-nav{ display:none !important; } .header-menu-btn{ display:inline-flex !important; } .mobile-nav.is-open{ display:flex !important; } }
 @media(min-width:1200px) and (max-width:1365px){ .header-nav{ gap:1.1rem; } .header-nav a{ font-size:.94rem; } }
+/* acesso à página de Governador Valadares pela seção Sobre */
+.about-acoes{ display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:1.4rem; }
+.about-acoes .about-cta{ margin:0 !important; }
+.about-gv{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:0 20px; border-radius:12px; border:1.5px solid #173A58; background:rgba(255,255,255,.85); color:#173A58; font-size:14.4px; font-weight:600; text-decoration:none; transition:background-color .25s ease, color .25s ease; }
+.about-gv:hover{ background:#173A58; color:#FFFFFF; }
+@media(max-width:639px){ .about-acoes{ justify-content:center; } .about-gv{ min-height:46px; font-size:13px; padding:0 18px; } }
 </style>
 </head>
 <body>
@@ -2675,7 +2681,10 @@ body{
 
         <p>Um espaço de escuta, acolhimento e cuidado para ajudar você a compreender melhor o que está vivendo e construir novos caminhos.</p>
 
-        <a href="https://wa.me/5533991351540?text=Ol%C3%A1%2C%20Claudia!%20Quero%20saber%20mais%20sobre%20a%20terapia." target="_blank" rel="noopener" class="btn btn-primary about-cta">Agendar uma consulta</a>
+        <div class="about-acoes">
+          <a href="https://wa.me/5533991351540?text=Ol%C3%A1%2C%20Claudia!%20Quero%20saber%20mais%20sobre%20a%20terapia." target="_blank" rel="noopener" class="btn btn-primary about-cta">Agendar uma consulta</a>
+          <a class="about-gv" href="/psicologa-em-governador-valadares">Psicóloga em Governador Valadares <span aria-hidden="true">&rarr;</span></a>
+        </div>
       </div>
 
     </div>
