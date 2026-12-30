@@ -13,7 +13,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="google-site-verification" content="Tt01LAFpiBZ_yXwFvnGcHMe9U-it2Vp0Km9Rw5uKW0Y" />
-<title>Psicóloga Claudia Queiroz</title>
+<title>Psicóloga em Governador Valadares | Terapia de Casal, Família e Individual — Cláudia Queiroz</title>
 <meta name="description" content="Psicóloga há 29 anos, especialista em relacionamentos, ansiedade e depressão. Atendimento presencial em Governador Valadares/MG e online para todo o Brasil." />
 
 <link rel="canonical" href="https://www.psiclaudiaqueiroz.com.br/" />
@@ -34,7 +34,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600&family=Roboto:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{
     --bg:#FFFFFF;
@@ -107,7 +107,9 @@ body{
     align-items:center;
     gap:2.25rem;
   }
-  @media(min-width:900px){ .header-nav{ display:flex; } }
+  @media(min-width:1100px){ .header-nav{ display:flex; } }
+  @media(min-width:1100px) and (max-width:1279px){ .header-nav{ gap:1.4rem; } .header-nav a{ font-size:.98rem; } }
+  .header-nav a{ white-space:nowrap; }
   .header-nav a{
     position:relative;
     font-size:1.05rem;
@@ -179,7 +181,7 @@ body{
     color:#FFFFFF;
     cursor:pointer;
   }
-  @media(min-width:900px){ .header-menu-btn{ display:none; } }
+  @media(min-width:1100px){ .header-menu-btn{ display:none; } }
   @media(min-width:1024px){
     .header-inner{ height:84px; }
     .header-logo{ height:50px; }
@@ -225,7 +227,7 @@ body{
     transition:background-color .25s ease;
   }
   .mobile-nav-cta:hover{ background:var(--color-cta-hover); }
-  @media(min-width:900px){ .mobile-nav{ display:none !important; } }
+  @media(min-width:1100px){ .mobile-nav{ display:none !important; } }
 
 /* ===== HERO ===== */
 .hero{
@@ -2267,6 +2269,10 @@ body{
 }
 @media(max-width:639px){ .accompany-card{ padding:26px 24px; } }
 @media(min-width:900px){ .accompany-card{ min-height:222px; } }
+.accompany-card-link{ transition:transform .2s ease, box-shadow .2s ease; }
+.accompany-card-link:hover{ transform:translateY(-3px); box-shadow:0 18px 40px rgba(21,44,69,.12); }
+.accompany-card-more{ margin-top:14px; font-size:14px; font-weight:700; color:#FF3131; text-decoration:none; }
+.accompany-card-more::after{ content:""; position:absolute; inset:0; border-radius:12px; }
 .accompany-card h3{
   margin:0;
   font-family:'Playfair Display',serif;
@@ -2310,7 +2316,7 @@ body{
 }
 @media(min-width:900px){
   .perks-grid{
-    grid-template-columns:repeat(4,1fr);
+    grid-template-columns:repeat(3,1fr);
     column-gap:32px;
     row-gap:48px;
     margin-top:80px;
@@ -2329,14 +2335,16 @@ body{
 .perks-number{
   display:block;
   text-align:center;
-  font-family:'Manrope',sans-serif;
-  font-weight:600;
-  font-size:60px;
+  font-family:'Roboto',sans-serif;
+  font-weight:700;
+  font-size:76px;
   line-height:1;
   color:#FFFFFF;
   text-shadow:0px 0px 1px #000000;
 }
-@media(min-width:900px){ .perks-number{ font-size:96px; } }
+@media(min-width:900px){
+  .perks-number{ font-size:128px; }
+}
 
 .perks-text{ text-align:center; }
 .perks-text h3{
@@ -2379,6 +2387,35 @@ body{
   .whatsapp-float{ width:52px; height:52px; right:16px; bottom:16px; }
   .whatsapp-float svg{ width:26px; height:26px; }
 }
+/* botões um pouco menores no celular */
+@media(max-width:639px){
+  a.signs-cta-btn, .cta-row a.btn, a.btn.about-cta, a.faq-cta-btn, a.tc-btn, .mobile-nav a.mobile-nav-cta{ width:auto !important; max-width:100%; height:auto !important; min-height:46px !important; padding:8px 20px !important; font-size:13px !important; line-height:1.3; gap:8px !important; }
+  a.signs-cta-btn svg, .cta-row a.btn svg, a.tc-btn svg, a.mobile-nav-cta svg{ width:16px; height:16px; flex-shrink:0; }
+  a.faq-cta-btn{ font-size:12px !important; }
+  .header-actions a.btn-primary{ height:36px !important; padding:0 13px !important; font-size:12px !important; }
+}
+/* caminho para a página de terapia de casal */
+.casal-guide{ display:inline-flex; align-items:center; gap:10px; margin-top:16px; padding:8px 16px 8px 8px; border-radius:999px; background:#FFFFFF; border:1px solid rgba(35,62,88,.16); box-shadow:0 8px 22px rgba(21,44,69,.1); color:#173A58; font-size:14px; font-weight:700; text-decoration:none; transition:transform .2s ease, box-shadow .2s ease; }
+.casal-guide:hover{ transform:translateY(-2px); box-shadow:0 12px 28px rgba(21,44,69,.16); }
+.casal-guide-tag{ padding:4px 10px; border-radius:999px; background:#FF3131; color:#FFFFFF; font-size:10.5px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.casal-guide-arrow{ color:#FF3131; font-size:16px; }
+.accompany-card.accompany-card-link{ background:#173A58; border-color:#173A58; box-shadow:0 22px 50px rgba(21,44,69,.24); }
+.accompany-card.accompany-card-link h3{ color:#FFFFFF; }
+.accompany-card.accompany-card-link p{ color:rgba(255,255,255,.88); }
+.accompany-card.accompany-card-link .accompany-card-line{ background:#E5C58A; }
+.accompany-card.accompany-card-link .accompany-card-more{ display:inline-block; margin-top:20px; padding:11px 20px; border-radius:999px; background:#FFFFFF; color:#173A58; }
+.accompany-card.accompany-card-link .accompany-card-more::after{ border-radius:12px; }
+.casal-card-tag{ position:absolute; top:14px; right:14px; padding:4px 10px; border-radius:999px; background:#FF3131; color:#FFFFFF; font-size:10.5px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+.header-nav a[href="/terapia-de-casal"]{ padding:6px 14px; border:1px solid #DCA655; border-radius:999px; color:#FFFFFF; }
+.header-nav a[href="/terapia-de-casal"]::after{ display:none; }
+.header-nav a[href="/terapia-de-casal"]:hover{ background:#DCA655; color:#173A58; }
+.mobile-nav-links a[href="/terapia-de-casal"]{ align-self:flex-start; padding:8px 16px; border:1px solid #DCA655; border-radius:999px; }
+@media(max-width:639px){ .casal-guide{ font-size:13px; margin-top:14px; } }
+.casal-guide.casal-guide-desk{ display:none; }
+@media(min-width:1024px){
+  .hero-content .casal-guide{ display:none; }
+  .casal-guide.casal-guide-desk{ display:inline-flex; position:absolute; z-index:5; top:22px; right:24px; margin:0; }
+}
 </style>
 </head>
 <body>
@@ -2393,6 +2430,7 @@ body{
       <a href="#faq">Por onde começar</a>
       <a href="#faq">Dúvidas</a>
       <a href="#localizacao">Localização</a>
+      <a href="/terapia-de-casal">Terapia de casal</a>
     </nav>
 
     <div class="header-actions">
@@ -2411,11 +2449,13 @@ body{
     <a href="#faq">Por onde começar</a>
     <a href="#faq">Dúvidas</a>
     <a href="#localizacao">Localização</a>
+    <a href="/terapia-de-casal">Terapia de casal</a>
   </nav>
   <a href="https://wa.me/5533991351540?text=Ol%C3%A1%2C%20Claudia!%20Quero%20saber%20mais%20sobre%20a%20terapia." target="_blank" rel="noopener" class="mobile-nav-cta"><svg width="18" height="18" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.35 5.07L2 22l5.06-1.33A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm5.2 14.2c-.22.62-1.28 1.18-1.77 1.24-.45.06-.99.24-3.3-.7-2.78-1.15-4.53-3.98-4.67-4.17-.14-.19-1.12-1.49-1.12-2.84 0-1.35.7-2.01.95-2.28.25-.27.55-.34.73-.34.18 0 .36 0 .52.01.17.01.39-.06.6.46.22.53.75 1.83.81 1.96.06.13.1.28.02.45-.08.17-.13.28-.25.43-.13.15-.27.34-.38.46-.13.13-.26.27-.11.53.15.26.68 1.12 1.46 1.81 1 .89 1.84 1.16 2.1 1.29.26.13.41.11.56-.07.15-.17.65-.75.82-1.01.17-.26.34-.22.57-.13.23.09 1.47.69 1.72.82.25.13.42.19.48.3.06.11.06.61-.16 1.24z"></path></svg>Agendar conversa</a>
 </div>
 
 <section class="hero" id="hero">
+  <a class="casal-guide casal-guide-desk" href="/terapia-de-casal"><span class="casal-guide-tag">Novo</span>Conheça a terapia de casal <span class="casal-guide-arrow" aria-hidden="true">&rarr;</span></a>
   <picture class="hero-bg" aria-hidden="true">
     <source media="(min-width:1024px)" srcset="images/hero-desktop-bg.webp">
     <img src="images/hero-mobile-bg.webp" alt="">
@@ -2468,6 +2508,8 @@ body{
             <span class="btn-text-mobile">Agende sua consulta</span><span class="btn-text-desktop">Agendar conversa</span>
           </a>
         </div>
+
+        <a class="casal-guide" href="/terapia-de-casal"><span class="casal-guide-tag">Novo</span>Conheça a terapia de casal <span class="casal-guide-arrow" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
     <div class="hero-deco" aria-hidden="true">
@@ -2487,6 +2529,14 @@ body{
     </div>
 
     <div class="accompany-grid">
+      <article class="accompany-card accompany-card-link">
+        <span class="casal-card-tag">Novo</span>
+        <h3>Terapia de casal</h3>
+        <span class="accompany-card-line" aria-hidden="true"></span>
+        <p>Acompanhamento para casais que querem melhorar a comunicação, superar crises e fortalecer a relação.</p>
+        <a class="accompany-card-more" href="/terapia-de-casal" aria-label="Saiba mais sobre terapia de casal">Ver a página completa &rarr;</a>
+      </article>
+
       <article class="accompany-card">
         <h3>Relacionamentos</h3>
         <span class="accompany-card-line" aria-hidden="true"></span>
@@ -2544,11 +2594,11 @@ body{
         </div>
       </div>
       <div class="perks-item">
+        <span class="perks-number" aria-hidden="true">02</span>
         <div class="perks-text">
           <h3>Fortalecimento da autoestima</h3>
           <p>Construa uma relação mais saudável com você, reconhecendo seu valor e suas conquistas.</p>
         </div>
-        <span class="perks-number" aria-hidden="true">02</span>
       </div>
       <div class="perks-item">
         <span class="perks-number" aria-hidden="true">03</span>
@@ -2558,15 +2608,27 @@ body{
         </div>
       </div>
       <div class="perks-item">
+        <span class="perks-number" aria-hidden="true">04</span>
         <div class="perks-text">
           <h3>Mais segurança para decidir</h3>
           <p>Ganhe clareza e confiança para tomar decisões importantes na sua vida, sem culpa ou insegurança.</p>
         </div>
-        <span class="perks-number" aria-hidden="true">04</span>
+      </div>
+      <div class="perks-item">
+        <span class="perks-number" aria-hidden="true">05</span>
+        <div class="perks-text">
+          <h3>Comunicação sem brigas</h3>
+          <p>Aprendam a conversar sobre o que incomoda, sem transformar cada conversa em uma discussão.</p>
+        </div>
+      </div>
+      <div class="perks-item">
+        <span class="perks-number" aria-hidden="true">06</span>
+        <div class="perks-text">
+          <h3>Reconstrução da confiança</h3>
+          <p>Superem crises e mágoas com diálogo e respeito, num caminho construído a dois.</p>
+        </div>
       </div>
     </div>
-
-    
   </div>
 </section>
 
@@ -2826,6 +2888,7 @@ body{
           <li><a href="#faq">Por onde começar</a></li>
           <li><a href="#faq">Dúvidas</a></li>
           <li><a href="#localizacao">Localização</a></li>
+          <li><a href="/terapia-de-casal">Terapia de casal</a></li>
           <li><a href="/privacidade.html">Política de Privacidade</a></li>
         </ul>
       </div>
